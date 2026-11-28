@@ -1,67 +1,84 @@
-# budget-forecaster
+# Budget Forecaster
 
-Python financial forecasting and scenario analysis for personal budgets.
+**Personal cash flow forecasting, scenario analysis and Monte Carlo simulation.**
 
-Upload a bank export (or use the bundled sample), and the app forecasts every spending category and your income separately, then runs 5,000 Monte Carlo simulations to answer the questions that matter: *how much will I have in 12 months, how likely am I to go overdrawn, and how likely am I to hit my savings goal?*
+Developed by [Leke Mogaji](https://github.com/lekemog) and [Alpha Matuluko](https://github.com/matulukoalpha).
 
-![Budget Forecaster screenshot](docs/screenshot.png)
+We wanted to build something that goes beyond tracking past spending. The idea is to use transaction history to estimate future cash flow and, more importantly, understand how uncertain that estimate is.
 
-## Project authors
+The application forecasts income and expenditure by category, then simulates 5,000 possible outcomes to estimate future balances, the risk of going overdrawn and the likelihood of reaching a savings target.
 
-This project is a joint collaboration by:
+![Budget Forecaster dashboard](docs/screenshot.png)
 
-- **Leke Mogaji** ([@lekemog](https://github.com/lekemog))
-- **Alpha Matuluko** ([@matulukoalpha](https://github.com/matulukoalpha))
+## How it works
 
-Both are credited as co-developers of the project.
+| Stage | Approach |
+| --- | --- |
+| Data preparation | Parse bank CSV exports, categorise transactions and aggregate them monthly. |
+| Forecasting | Compare moving averages, damped Holt trends, seasonal naive forecasts and additive damped Holt-Winters models. |
+| Model selection | Choose the model with the lowest walk-forward, one-step mean absolute error (MAE) for each category. |
+| Risk modelling | Jointly bootstrap historical forecast residuals across spending categories. |
+| Scenario analysis | Apply changes to income, inflation, spending categories and one-off expenses. |
 
-## What it does
+### Why we use simulation
 
-- **Reads messy CSVs.** Accepts `date` + `amount` (+ optional `category` or `description`). Bank exports without categories are auto-categorised by merchant keywords (Tesco, Leap, Deliveroo, Spotify, …).
-- **Picks a model per category by backtest.** Each series is fitted with up to four candidates: 6-month average, damped-trend Holt, seasonal naive and Holt-Winters (additive, damped). The winner is chosen by **walk-forward one-step MAE**, not in-sample fit, so the model that actually predicted best out of sample wins.
-- **Simulates realistic uncertainty.** Forecast errors from the backtest are **jointly bootstrapped** (one historical month of errors for every category at once), so categories that move together, like eating out and shopping in December, still move together in the simulation.
-- **Scenario analysis.** Income shocks, annual inflation on spending, per-category cuts or increases, and dated one-off costs.
-- **Outputs.** Percentile fan chart of your balance (5/25/50/75/95), probability of going overdrawn, probability of reaching a savings goal, and per-category model diagnostics.
+A single forecast does not tell us much about the risk of running out of money. We use Monte Carlo simulation to generate a distribution of possible balances instead.
 
-## Run it
+We resample an entire historical month's forecast errors together rather than drawing an independent error for every category. This helps preserve relationships between expenses that tend to move together, such as shopping and eating out around Christmas.
+
+The dashboard displays the 5th, 25th, 50th, 75th and 95th percentiles, alongside the probability of going overdrawn and reaching a specified savings goal.
+
+## Getting started
 
 ```bash
+git clone https://github.com/lekemog/budget-forecaster.git
+cd budget-forecaster
 pip install -r requirements.txt
 uvicorn forecaster.api:app --reload
-# open http://localhost:8000
 ```
 
-Command line:
+Open [localhost:8000](http://localhost:8000). You can upload a CSV containing `date` and `amount` columns, with optional `category` or `description` columns, or use the bundled synthetic dataset.
+
+### Command line
 
 ```bash
 python -m forecaster data/sample_transactions.csv --balance 800 --goal 1500 --inflation 2
 ```
 
-Docker: `docker build -t budget-forecaster . && docker run -p 8000:8000 budget-forecaster`
+### Docker
+
+```bash
+docker build -t budget-forecaster .
+docker run -p 8000:8000 budget-forecaster
+```
 
 ## API
 
-| Method | Path | Description |
+| Method | Endpoint | Purpose |
 | --- | --- | --- |
-| `POST` | `/api/analyse` | Body: `csv` (raw text, optional), `horizon`, `starting_balance`, `income_change_pct`, `inflation_pct`, `category_changes`, `one_offs`, `savings_goal`, `n_sims` |
-| `GET` | `/api/sample.csv` | Synthetic sample dataset |
+| POST | `/api/analyse` | Run forecasts and simulations with user-defined assumptions. |
+| GET | `/api/sample.csv` | Download the synthetic sample dataset. |
 
-Interactive docs at `/docs`.
+The analysis endpoint accepts `csv`, `horizon`, `starting_balance`, `income_change_pct`, `inflation_pct`, `category_changes`, `one_offs`, `savings_goal` and `n_sims`. Interactive API documentation is available at `/docs`.
 
-## Project layout
+## Repository structure
 
-```
+```text
 forecaster/
-  data.py        CSV parsing, auto-categorisation, monthly aggregation, sample data
-  models.py      candidate models + walk-forward model selection
-  scenarios.py   Monte Carlo engine (joint residual bootstrap)
-  api.py         FastAPI app, serves the frontend
-web/             frontend (vanilla JS + Chart.js)
-tests/           pytest suite (run: pytest -q)
+  data.py        Data ingestion and categorisation
+  models.py      Forecasting and walk-forward validation
+  scenarios.py   Monte Carlo simulation
+  api.py         FastAPI backend
+web/             Dashboard (JavaScript and Chart.js)
+tests/           Automated tests
 ```
 
-## Design notes and limitations
+Run the tests with `pytest -q`.
 
-- Noise is drawn independently month to month, so the simulation doesn't model persistent shocks (e.g. losing a job for six months). Use the income-change slider for that.
-- Short histories (< 8 months) fall back to a 6-month average; seasonality needs 13+ months.
-- The sample data is synthetic and for demonstration only.
+## Limitations and next steps
+
+The current simulation samples errors independently across months, so it does not explicitly model persistent shocks such as several months of unemployment. Short histories (fewer than eight months) fall back to a six-month average, and seasonal models require at least 13 months of data.
+
+We would like to explore persistent income shocks, more robust transaction categorisation and comparisons against longer out-of-sample histories.
+
+The sample dataset is synthetic. Please do not commit personal bank transactions to this public repository.
