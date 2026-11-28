@@ -1,0 +1,439 @@
+date,amount,category
+2024-06-01,-52.24,Groceries
+2024-06-01,-16.17,Eating out
+2024-06-01,-31.21,Eating out
+2024-06-02,-24.98,Subscriptions
+2024-06-04,-57.86,Transport
+2024-06-06,-7.31,Eating out
+2024-06-11,-164.33,Shopping
+2024-06-14,-28.52,Eating out
+2024-06-17,-15.42,Eating out
+2024-06-19,-59.13,Groceries
+2024-06-22,-16.82,Eating out
+2024-06-24,-20.38,Eating out
+2024-06-25,1650.11,Income
+2024-06-25,-5.64,Eating out
+2024-06-25,-99.31,Groceries
+2024-06-25,-55.47,Groceries
+2024-06-27,-8.88,Eating out
+2024-07-02,-24.98,Subscriptions
+2024-07-03,-16.32,Eating out
+2024-07-04,-60.34,Transport
+2024-07-05,-15.33,Eating out
+2024-07-07,-81.27,Groceries
+2024-07-10,-66.66,Groceries
+2024-07-11,-46.92,Shopping
+2024-07-11,-6.74,Eating out
+2024-07-14,-67.67,Groceries
+2024-07-18,-25.73,Eating out
+2024-07-19,-83.32,Groceries
+2024-07-25,1727.34,Income
+2024-07-26,-14.81,Eating out
+2024-07-27,-25.15,Eating out
+2024-08-02,-24.98,Subscriptions
+2024-08-03,-53.75,Eating out
+2024-08-04,-63.42,Transport
+2024-08-11,-95.5,Shopping
+2024-08-15,-11.52,Eating out
+2024-08-16,-62.37,Groceries
+2024-08-16,-64.75,Groceries
+2024-08-16,-94.3,Groceries
+2024-08-24,-14.3,Eating out
+2024-08-25,1681.73,Income
+2024-08-27,-80.9,Groceries
+2024-09-01,-657.5,Rent
+2024-09-02,-24.98,Subscriptions
+2024-09-03,-34.26,Eating out
+2024-09-04,-96.71,Transport
+2024-09-10,-26.99,Eating out
+2024-09-11,-26.67,Eating out
+2024-09-11,-33.52,Shopping
+2024-09-21,-70.91,Groceries
+2024-09-22,-77.17,Groceries
+2024-09-22,-88.91,Groceries
+2024-09-25,-63.27,Groceries
+2024-09-25,-8.91,Eating out
+2024-09-25,1161.47,Income
+2024-09-25,-12.19,Eating out
+2024-09-26,-16.64,Eating out
+2024-10-01,-660.0,Rent
+2024-10-02,-24.98,Subscriptions
+2024-10-04,-93.6,Transport
+2024-10-07,-61.66,Groceries
+2024-10-09,-8.38,Eating out
+2024-10-11,-16.24,Shopping
+2024-10-12,-65.29,Groceries
+2024-10-19,-53.4,Groceries
+2024-10-19,-102.77,Groceries
+2024-10-25,1065.0,Income
+2024-10-25,-10.43,Eating out
+2024-11-01,-662.5,Rent
+2024-11-01,-25.61,Eating out
+2024-11-02,-24.98,Subscriptions
+2024-11-02,-29.75,Eating out
+2024-11-02,-43.47,Groceries
+2024-11-04,-82.61,Groceries
+2024-11-04,-106.68,Transport
+2024-11-07,-6.41,Eating out
+2024-11-09,-29.07,Eating out
+2024-11-11,-179.49,Shopping
+2024-11-12,-17.57,Eating out
+2024-11-13,-27.02,Eating out
+2024-11-20,-53.8,Groceries
+2024-11-25,1123.12,Income
+2024-11-26,-66.59,Groceries
+2024-12-01,-665.0,Rent
+2024-12-02,-24.98,Subscriptions
+2024-12-02,-103.59,Groceries
+2024-12-04,-82.85,Transport
+2024-12-05,-28.57,Eating out
+2024-12-10,-64.73,Groceries
+2024-12-11,-356.32,Shopping
+2024-12-11,-86.26,Groceries
+2024-12-13,-10.28,Eating out
+2024-12-16,-17.18,Eating out
+2024-12-16,-84.76,Groceries
+2024-12-18,-18.21,Eating out
+2024-12-19,-17.11,Eating out
+2024-12-20,-11.03,Eating out
+2024-12-23,-8.74,Eating out
+2024-12-23,-10.98,Eating out
+2024-12-25,-8.81,Eating out
+2024-12-25,-21.2,Eating out
+2024-12-25,1571.94,Income
+2024-12-27,-26.48,Eating out
+2025-01-01,-667.5,Rent
+2025-01-02,-24.98,Subscriptions
+2025-01-04,-100.09,Transport
+2025-01-06,-66.07,Groceries
+2025-01-07,-46.36,Groceries
+2025-01-11,-41.91,Shopping
+2025-01-15,-21.67,Eating out
+2025-01-18,-17.27,Eating out
+2025-01-20,-69.88,Groceries
+2025-01-21,-65.85,Groceries
+2025-01-21,-15.51,Eating out
+2025-01-23,-20.13,Eating out
+2025-01-25,1074.47,Income
+2025-01-25,-37.91,Eating out
+2025-01-26,-8.23,Eating out
+2025-02-01,-670.0,Rent
+2025-02-01,-16.63,Eating out
+2025-02-02,-24.98,Subscriptions
+2025-02-04,-100.45,Transport
+2025-02-11,-55.23,Shopping
+2025-02-20,-13.49,Eating out
+2025-02-21,-18.06,Eating out
+2025-02-22,-80.92,Groceries
+2025-02-22,-18.52,Eating out
+2025-02-23,-69.87,Groceries
+2025-02-24,-66.21,Groceries
+2025-02-25,-106.16,Groceries
+2025-02-25,1016.49,Income
+2025-03-01,-672.5,Rent
+2025-03-02,-24.98,Subscriptions
+2025-03-03,-79.24,Groceries
+2025-03-04,-99.69,Transport
+2025-03-04,-49.43,Groceries
+2025-03-07,-47.41,Eating out
+2025-03-11,-40.49,Shopping
+2025-03-12,-104.8,Groceries
+2025-03-13,-9.39,Eating out
+2025-03-13,-7.18,Eating out
+2025-03-20,-39.07,Eating out
+2025-03-25,1259.61,Income
+2025-03-26,-64.96,Groceries
+2025-04-01,-675.0,Rent
+2025-04-02,-24.98,Subscriptions
+2025-04-02,-19.74,Eating out
+2025-04-04,-93.61,Transport
+2025-04-05,-46.34,Groceries
+2025-04-05,-54.49,Groceries
+2025-04-08,-3.79,Eating out
+2025-04-11,-23.13,Shopping
+2025-04-19,-25.96,Eating out
+2025-04-22,-25.01,Eating out
+2025-04-24,-69.85,Groceries
+2025-04-25,-16.74,Eating out
+2025-04-25,-65.93,Groceries
+2025-04-25,1121.12,Income
+2025-04-27,-4.78,Eating out
+2025-05-01,-677.5,Rent
+2025-05-02,-24.98,Subscriptions
+2025-05-04,-102.35,Transport
+2025-05-07,-35.93,Eating out
+2025-05-11,-40.32,Groceries
+2025-05-11,-58.01,Shopping
+2025-05-13,-92.78,Groceries
+2025-05-15,-7.92,Eating out
+2025-05-18,-27.37,Eating out
+2025-05-20,-62.13,Groceries
+2025-05-22,-7.38,Eating out
+2025-05-23,-35.86,Eating out
+2025-05-25,-13.63,Eating out
+2025-05-25,1076.42,Income
+2025-05-27,-55.09,Groceries
+2025-06-01,-54.54,Groceries
+2025-06-02,-24.98,Subscriptions
+2025-06-04,-54.6,Transport
+2025-06-05,-38.6,Eating out
+2025-06-11,-88.68,Shopping
+2025-06-13,-8.89,Eating out
+2025-06-15,-89.23,Groceries
+2025-06-15,-91.66,Groceries
+2025-06-21,-68.69,Groceries
+2025-06-21,-17.37,Eating out
+2025-06-25,1591.74,Income
+2025-06-26,-16.83,Eating out
+2025-07-02,-34.97,Subscriptions
+2025-07-02,-46.97,Groceries
+2025-07-04,-41.22,Transport
+2025-07-05,-63.96,Groceries
+2025-07-08,-5.21,Eating out
+2025-07-10,-8.16,Eating out
+2025-07-11,-80.07,Shopping
+2025-07-13,-78.86,Groceries
+2025-07-18,-22.34,Eating out
+2025-07-19,-10.75,Eating out
+2025-07-21,-21.68,Eating out
+2025-07-21,-62.77,Groceries
+2025-07-25,1582.14,Income
+2025-07-26,-45.54,Eating out
+2025-08-02,-34.97,Subscriptions
+2025-08-02,-27.58,Eating out
+2025-08-03,-82.93,Groceries
+2025-08-04,-4.0,Eating out
+2025-08-04,-47.31,Transport
+2025-08-06,-8.22,Eating out
+2025-08-11,-66.1,Groceries
+2025-08-11,-64.69,Shopping
+2025-08-14,-8.89,Eating out
+2025-08-19,-17.01,Eating out
+2025-08-19,-40.88,Groceries
+2025-08-25,1664.4,Income
+2025-08-25,-7.94,Eating out
+2025-08-26,-36.32,Groceries
+2025-09-01,-687.5,Rent
+2025-09-01,-13.08,Eating out
+2025-09-02,-34.97,Subscriptions
+2025-09-04,-94.54,Transport
+2025-09-06,-14.39,Eating out
+2025-09-07,-18.99,Eating out
+2025-09-07,-63.71,Groceries
+2025-09-07,-52.49,Groceries
+2025-09-07,-62.02,Groceries
+2025-09-11,-38.29,Shopping
+2025-09-13,-22.69,Eating out
+2025-09-17,-20.52,Eating out
+2025-09-18,-13.21,Eating out
+2025-09-22,-62.73,Groceries
+2025-09-23,-18.9,Eating out
+2025-09-24,-14.63,Eating out
+2025-09-25,1348.01,Income
+2025-09-26,-18.32,Eating out
+2025-10-01,-690.0,Rent
+2025-10-02,-77.61,Groceries
+2025-10-02,-34.97,Subscriptions
+2025-10-03,-11.71,Eating out
+2025-10-03,-70.3,Groceries
+2025-10-03,-10.36,Eating out
+2025-10-04,-2.72,Eating out
+2025-10-04,-75.74,Transport
+2025-10-09,-69.67,Groceries
+2025-10-10,-26.31,Eating out
+2025-10-11,-124.57,Shopping
+2025-10-11,-10.96,Eating out
+2025-10-11,-24.26,Eating out
+2025-10-13,-21.47,Eating out
+2025-10-20,-21.88,Eating out
+2025-10-24,-20.82,Eating out
+2025-10-25,1237.34,Income
+2025-10-26,-88.11,Groceries
+2025-10-27,-21.9,Eating out
+2025-11-01,-692.5,Rent
+2025-11-02,-34.97,Subscriptions
+2025-11-04,-62.29,Groceries
+2025-11-04,-102.3,Transport
+2025-11-05,-15.43,Eating out
+2025-11-06,-11.24,Eating out
+2025-11-07,-9.32,Eating out
+2025-11-08,-9.76,Eating out
+2025-11-10,-25.54,Eating out
+2025-11-11,-29.46,Shopping
+2025-11-12,-23.12,Eating out
+2025-11-12,-83.18,Groceries
+2025-11-13,-12.76,Eating out
+2025-11-15,-72.15,Groceries
+2025-11-16,-110.25,Groceries
+2025-11-17,-31.77,Eating out
+2025-11-19,-27.09,Eating out
+2025-11-25,1125.91,Income
+2025-12-01,-695.0,Rent
+2025-12-02,-34.97,Subscriptions
+2025-12-02,-119.88,Groceries
+2025-12-04,-88.19,Transport
+2025-12-07,-9.5,Eating out
+2025-12-10,-95.58,Groceries
+2025-12-11,-121.68,Shopping
+2025-12-13,-8.49,Eating out
+2025-12-14,-105.08,Groceries
+2025-12-15,-24.77,Eating out
+2025-12-16,-60.5,Eating out
+2025-12-16,-26.04,Eating out
+2025-12-19,-10.61,Eating out
+2025-12-20,-87.39,Groceries
+2025-12-21,-15.08,Eating out
+2025-12-25,1435.48,Income
+2025-12-26,-8.57,Eating out
+2026-01-01,-697.5,Rent
+2026-01-02,-34.97,Subscriptions
+2026-01-04,-94.45,Transport
+2026-01-04,-76.53,Groceries
+2026-01-05,-117.41,Groceries
+2026-01-05,-2.56,Eating out
+2026-01-07,-21.54,Eating out
+2026-01-11,-80.62,Shopping
+2026-01-11,-50.38,Groceries
+2026-01-16,-78.31,Groceries
+2026-01-22,-11.68,Eating out
+2026-01-25,1289.07,Income
+2026-02-01,-37.03,Groceries
+2026-02-01,-700.0,Rent
+2026-02-02,-34.97,Subscriptions
+2026-02-04,-95.12,Transport
+2026-02-06,-48.0,Eating out
+2026-02-07,-30.06,Groceries
+2026-02-11,-63.81,Shopping
+2026-02-20,-11.1,Eating out
+2026-02-21,-32.77,Groceries
+2026-02-21,-41.83,Groceries
+2026-02-24,-17.02,Eating out
+2026-02-25,1358.19,Income
+2026-03-01,-702.5,Rent
+2026-03-02,-34.97,Subscriptions
+2026-03-03,-25.37,Eating out
+2026-03-04,-12.38,Eating out
+2026-03-04,-87.09,Transport
+2026-03-06,-43.87,Groceries
+2026-03-08,-67.05,Groceries
+2026-03-10,-5.42,Eating out
+2026-03-11,-38.46,Shopping
+2026-03-12,-13.69,Eating out
+2026-03-13,-77.48,Groceries
+2026-03-17,-14.4,Eating out
+2026-03-20,-11.15,Eating out
+2026-03-24,-129.47,Groceries
+2026-03-25,1153.79,Income
+2026-04-01,-705.0,Rent
+2026-04-02,-34.97,Subscriptions
+2026-04-04,-95.11,Transport
+2026-04-06,-49.69,Groceries
+2026-04-07,-14.72,Eating out
+2026-04-11,-22.25,Eating out
+2026-04-11,-21.64,Shopping
+2026-04-13,-41.65,Groceries
+2026-04-14,-6.01,Eating out
+2026-04-18,-30.39,Groceries
+2026-04-19,-41.11,Eating out
+2026-04-20,-106.71,Groceries
+2026-04-25,1208.08,Income
+2026-05-01,-707.5,Rent
+2026-05-02,-34.97,Subscriptions
+2026-05-04,-92.28,Transport
+2026-05-10,-9.03,Eating out
+2026-05-11,-63.04,Groceries
+2026-05-11,-30.54,Shopping
+2026-05-13,-6.07,Eating out
+2026-05-14,-51.85,Groceries
+2026-05-17,-18.95,Eating out
+2026-05-17,-23.93,Eating out
+2026-05-18,-50.28,Groceries
+2026-05-18,-139.92,Groceries
+2026-05-24,-12.86,Eating out
+2026-05-25,1154.68,Income
+2026-06-02,-34.97,Subscriptions
+2026-06-04,-61.14,Transport
+2026-06-05,-28.27,Eating out
+2026-06-06,-18.52,Eating out
+2026-06-06,-69.98,Groceries
+2026-06-08,-27.47,Eating out
+2026-06-11,-115.07,Shopping
+2026-06-12,-61.59,Groceries
+2026-06-21,-48.85,Groceries
+2026-06-23,-14.53,Eating out
+2026-06-25,1597.9,Income
+2026-06-27,-87.99,Groceries
+2026-07-02,-34.97,Subscriptions
+2026-07-04,-45.87,Transport
+2026-07-07,-32.38,Eating out
+2026-07-07,-16.82,Eating out
+2026-07-09,-39.5,Eating out
+2026-07-11,-82.03,Shopping
+2026-07-17,-75.7,Groceries
+2026-07-19,-46.6,Groceries
+2026-07-20,-19.4,Eating out
+2026-07-21,-72.02,Groceries
+2026-07-23,-48.88,Eating out
+2026-07-23,-67.7,Groceries
+2026-07-25,-18.65,Eating out
+2026-07-25,1663.86,Income
+2026-08-01,-17.65,Eating out
+2026-08-02,-21.38,Eating out
+2026-08-02,-34.97,Subscriptions
+2026-08-03,-86.97,Groceries
+2026-08-04,-53.49,Transport
+2026-08-04,-54.15,Groceries
+2026-08-07,-26.07,Eating out
+2026-08-11,-47.0,Shopping
+2026-08-12,-13.8,Eating out
+2026-08-14,-55.42,Groceries
+2026-08-18,-66.52,Groceries
+2026-08-19,-33.32,Eating out
+2026-08-20,-12.62,Eating out
+2026-08-25,1653.22,Income
+2026-09-01,-717.5,Rent
+2026-09-02,-34.97,Subscriptions
+2026-09-04,-88.25,Transport
+2026-09-07,-95.31,Groceries
+2026-09-07,-24.97,Eating out
+2026-09-11,-95.75,Shopping
+2026-09-12,-5.45,Eating out
+2026-09-12,-15.02,Eating out
+2026-09-15,-30.68,Eating out
+2026-09-16,-58.23,Groceries
+2026-09-22,-110.24,Groceries
+2026-09-25,1199.24,Income
+2026-09-26,-129.14,Groceries
+2026-09-27,-21.61,Eating out
+2026-10-01,-720.0,Rent
+2026-10-02,-34.97,Subscriptions
+2026-10-04,-57.75,Groceries
+2026-10-04,-104.22,Transport
+2026-10-06,-90.99,Groceries
+2026-10-08,-66.84,Groceries
+2026-10-08,-21.58,Eating out
+2026-10-08,-10.71,Eating out
+2026-10-09,-14.47,Eating out
+2026-10-10,-78.5,Groceries
+2026-10-11,-55.97,Shopping
+2026-10-12,-11.21,Eating out
+2026-10-20,-22.39,Eating out
+2026-10-24,-15.05,Eating out
+2026-10-25,1167.24,Income
+2026-11-01,-33.53,Groceries
+2026-11-01,-722.5,Rent
+2026-11-02,-34.97,Subscriptions
+2026-11-04,-95.52,Transport
+2026-11-08,-9.99,Eating out
+2026-11-11,-24.0,Shopping
+2026-11-12,-71.83,Groceries
+2026-11-12,-10.21,Eating out
+2026-11-15,-45.9,Groceries
+2026-11-16,-44.35,Groceries
+2026-11-16,-43.16,Eating out
+2026-11-16,-18.63,Eating out
+2026-11-17,-28.23,Eating out
+2026-11-20,-32.55,Eating out
+2026-11-21,-28.47,Eating out
+2026-11-25,1051.12,Income
+2026-11-26,-13.38,Eating out

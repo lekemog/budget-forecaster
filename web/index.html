@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Forecaster</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Cpath d=%22M1 12 6 7l3 3 6-7%22 fill=%22none%22 stroke=%22%232B7A78%22 stroke-width=%222.2%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1 class="brand">Budget Forecaster</h1>
+  <p class="dataset" id="dataset">Loading sample data…</p>
+</header>
+
+<main class="layout">
+  <aside class="controls" aria-label="Scenario settings">
+    <section class="group">
+      <h2>Your data</h2>
+      <label class="upload">
+        <input type="file" id="file" accept=".csv,text/csv">
+        <span>Upload transactions CSV</span>
+      </label>
+      <p class="hint">Needs <code>date</code> and <code>amount</code> columns. A <code>category</code> or <code>description</code> column is used if present. Files are processed in memory and not stored.</p>
+      <p class="hint"><a href="/api/sample.csv" download="sample_transactions.csv">Download the sample file</a> · <button type="button" class="link" id="use-sample">Use sample data</button></p>
+    </section>
+
+    <section class="group">
+      <h2>Scenario</h2>
+      <label class="field">Starting balance (€)
+        <input type="number" id="balance" value="800" step="50">
+      </label>
+      <label class="field">Savings goal at end (€)
+        <input type="number" id="goal" value="1500" step="100">
+      </label>
+      <label class="field">Forecast length
+        <select id="horizon">
+          <option value="6">6 months</option>
+          <option value="12" selected>12 months</option>
+          <option value="24">24 months</option>
+        </select>
+      </label>
+      <label class="field range">Income change <output id="income-out">0%</output>
+        <input type="range" id="income" min="-50" max="50" step="5" value="0">
+      </label>
+      <label class="field range">Inflation on spending (per year) <output id="infl-out">2%</output>
+        <input type="range" id="infl" min="0" max="10" step="0.5" value="2">
+      </label>
+    </section>
+
+    <section class="group">
+      <h2>One-off costs</h2>
+      <ul id="oneoffs" class="oneoffs"></ul>
+      <form id="oneoff-form" class="oneoff-form">
+        <input type="text" id="oo-label" placeholder="e.g. Flights home" aria-label="Description">
+        <input type="number" id="oo-amount" placeholder="€" aria-label="Amount" step="10">
+        <select id="oo-month" aria-label="Month"></select>
+        <button type="submit">Add cost</button>
+      </form>
+    </section>
+
+    <section class="group">
+      <h2>Cut or raise a category</h2>
+      <div id="cat-adjust" class="cat-adjust"><p class="hint">Categories appear after the first forecast.</p></div>
+    </section>
+  </aside>
+
+  <section class="results" aria-live="polite">
+    <div class="answer">
+      <p class="answer-lead" id="answer-lead">&nbsp;</p>
+      <p class="answer-figure" id="answer-figure">&nbsp;</p>
+      <p class="answer-range" id="answer-range">&nbsp;</p>
+    </div>
+
+    <dl class="facts">
+      <div><dt>Chance of going overdrawn</dt><dd id="f-over">–</dd></div>
+      <div><dt>Chance of reaching your goal</dt><dd id="f-goal">–</dd></div>
+      <div><dt>Average monthly surplus</dt><dd id="f-net">–</dd></div>
+    </dl>
+
+    <figure class="chart-card">
+      <figcaption>
+        <h2>Projected balance</h2>
+        <p>Dark band: middle 50% of 5,000 simulated futures. Light band: 90%.</p>
+      </figcaption>
+      <div class="chart-wrap tall"><canvas id="fan"></canvas></div>
+    </figure>
+
+    <figure class="chart-card">
+      <figcaption>
+        <h2>Income and spending, actual then forecast</h2>
+      </figcaption>
+      <div class="chart-wrap"><canvas id="flows"></canvas></div>
+    </figure>
+
+    <section class="table-card">
+      <h2>By category</h2>
+      <p class="hint">Each category gets its own model, picked by walk-forward backtest error (MAE: average miss per month).</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Category</th><th class="num">Last 6 mo avg</th><th class="num">Forecast avg</th><th>Trend</th><th>Model chosen</th><th class="num">MAE</th></tr></thead>
+          <tbody id="cat-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <p class="error" id="error" role="alert" hidden></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
