@@ -2,7 +2,7 @@
 
 **Personal cash flow forecasting, scenario analysis and Monte Carlo simulation.**
 
-Developed by [Leke Mogaji](https://github.com/lekemog) and [Alpha Matuluko](https://github.com/matulukoalpha).
+Developed collaboratively by [Leke Mogaji](https://github.com/lekemog), [Alpha Matuluko](https://github.com/matulukoalpha) and Ambrose.
 
 We wanted to build something that goes beyond tracking past spending. The idea is to use transaction history to estimate future cash flow and, more importantly, understand how uncertain that estimate is.
 
