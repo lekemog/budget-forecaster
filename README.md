@@ -6,6 +6,15 @@ Upload a bank export (or use the bundled sample), and the app forecasts every sp
 
 ![Budget Forecaster screenshot](docs/screenshot.png)
 
+## Project authors
+
+This project is a joint collaboration by:
+
+- **Leke Mogaji** ([@lekemog](https://github.com/lekemog))
+- **Alpha Matuluko** ([@matulukoalpha](https://github.com/matulukoalpha))
+
+Both are credited as co-developers of the project.
+
 ## What it does
 
 - **Reads messy CSVs.** Accepts `date` + `amount` (+ optional `category` or `description`). Bank exports without categories are auto-categorised by merchant keywords (Tesco, Leap, Deliveroo, Spotify, …).
