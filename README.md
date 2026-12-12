@@ -1,14 +1,21 @@
 # Budget Forecaster
 
-**Personal cash flow forecasting, scenario analysis and Monte Carlo simulation.**
+Python cash-flow forecasting app that estimates future balances, the probability of going overdrawn and the chance of hitting a savings goal. It selects a forecasting model for each transaction category using walk-forward validation and runs 5,000 simulations by default.
 
-Developed collaboratively by [Leke Mogaji](https://github.com/lekemog), [Alpha Matuluko](https://github.com/matulukoalpha) and Ambrose.
+**Explore the project** · [Dashboard screenshot](docs/screenshot.png) · [Forecasting models](forecaster/models.py) · [Monte Carlo engine](forecaster/scenarios.py) · [Sample transactions](data/sample_transactions.csv)
 
-We wanted to build something that goes beyond tracking past spending. The idea is to use transaction history to estimate future cash flow and, more importantly, understand how uncertain that estimate is.
+Built by [Leke Mogaji](https://github.com/lekemog), [Alpha Matuluko](https://github.com/matulukoalpha) and Ambrose.
 
-The application forecasts income and expenditure by category, then simulates 5,000 possible outcomes to estimate future balances, the risk of going overdrawn and the likelihood of reaching a savings target.
+## Run the demo
 
-![Budget Forecaster dashboard](docs/screenshot.png)
+```bash
+git clone https://github.com/lekemog/budget-forecaster.git
+cd budget-forecaster
+python -m pip install -r requirements.txt
+python -m uvicorn forecaster.api:app --reload
+```
+
+Open [localhost:8000](http://localhost:8000) and start with the bundled synthetic transactions. Change the starting balance, add a one-off expense or set a savings goal to see how the forecast distribution changes. For your own CSV, include `date` and `amount` columns, with optional `category` or `description` columns.
 
 ## How it works
 
@@ -27,17 +34,6 @@ A single forecast does not tell us much about the risk of running out of money. 
 We resample an entire historical month's forecast errors together rather than drawing an independent error for every category. This helps preserve relationships between expenses that tend to move together, such as shopping and eating out around Christmas.
 
 The dashboard displays the 5th, 25th, 50th, 75th and 95th percentiles, alongside the probability of going overdrawn and reaching a specified savings goal.
-
-## Getting started
-
-```bash
-git clone https://github.com/lekemog/budget-forecaster.git
-cd budget-forecaster
-pip install -r requirements.txt
-uvicorn forecaster.api:app --reload
-```
-
-Open [localhost:8000](http://localhost:8000). You can upload a CSV containing `date` and `amount` columns, with optional `category` or `description` columns, or use the bundled synthetic dataset.
 
 ### Command line
 
@@ -73,7 +69,7 @@ web/             Dashboard (JavaScript and Chart.js)
 tests/           Automated tests
 ```
 
-Run the tests with `pytest -q`.
+Install the test dependency with `python -m pip install -r requirements-dev.txt`, then run `python -m pytest -q`.
 
 ## Limitations and next steps
 
